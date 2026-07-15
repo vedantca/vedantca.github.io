@@ -1,11 +1,8 @@
-.DS_Store
-.claude/
-*.pdf
-IMG_2078.jpg
-8f601467-bd0e-4af1-bb06-c49ccca150f0.jpg
-vedant-portfolio.html
-powerbi-dashboard.jpg
-images/relive-segments.jpg
-images/portrait-candid.jpg
-images/ichip-competitive.jpg
-images/crm-kpi.jpg
+# Exclude everything by default
+*
+
+# Allow only the portfolio files
+!index.html
+!images/
+!images/**
+!.gitignore
